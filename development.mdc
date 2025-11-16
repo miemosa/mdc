@@ -1,0 +1,74 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Development Environment Rules
+
+## Architecture Compliance
+- Follow layered architecture design from @.architecture/docs/architecture.md
+- Implement proper separation of concerns
+- Use defined interfaces and contracts
+- Document architectural decisions in @.architecture/decisions/
+- Review against architecture considerations using AI Software Architect framework
+- Request intelligent specialist reviews: "Review this implementation for best practices"
+
+## IDE Setup
+- Configure linting tools in IDE:
+  - flake8
+  - isort
+  - black
+  - ESLint
+- Enable hot reload for development
+- Configure debugger properly
+- Use consistent code formatting
+
+## Local Environment
+- Use provided setup scripts
+- Configure local database properly
+- Set up seed data for development
+- Use proper environment variables
+- Follow local development guidelines
+
+## Code Quality
+- Use Python type hints
+- Implement static code analysis
+- Follow established code style
+- Use SCSS modules over inline styles
+- Use string enums instead of constants
+
+## Feature Implementation
+- Follow @.architecture/implementation/feature_guide.md
+- Complete implementation checklist from @feature_implementation.mdc
+- Document design decisions using @.architecture/decisions/adr_template.md
+- Include verification points
+- Plan for extensibility
+- Use AI Software Architect for design reviews
+
+## Git Workflow
+- Install git hooks during setup
+- Follow branching strategy
+- Write clear commit messages
+- Review code before committing
+- Keep PRs focused and manageable
+
+## Development Tools
+- Use provided debugging tools
+- Configure proper logging
+- Use development proxies
+- Set up proper monitoring
+- Follow tooling best practices
+
+## Testing Requirements
+- Write tests before implementation
+- Cover all critical paths
+- Include performance tests
+- Document test scenarios
+- Maintain test coverage
+
+## Documentation
+- Document all public interfaces
+- Include usage examples
+- Document extension points
+- Keep documentation up to date
+- Follow documentation guidelines

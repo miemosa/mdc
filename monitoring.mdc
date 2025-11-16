@@ -1,0 +1,47 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Monitoring and Logging Rules
+
+## Logging
+- Use DatadogLogger for production logging
+- Keep logs focused and meaningful
+- Reduce noise in logs
+- Use appropriate log levels
+- Structure logs for easy parsing
+
+## Alerts
+- Configure P0 alerts for critical issues
+- Reduce P1 alert noise
+- Only page on-call when necessary
+- Document alert triggers
+- Review alert thresholds regularly
+
+## Performance Monitoring
+- Monitor Gus performance in real-time
+- Track response times
+- Monitor resource usage
+- Set up proper SLOs
+- Document monitoring gaps
+
+## Error Tracking
+- Implement proper error handling
+- Track error rates
+- Monitor error patterns
+- Set up error notifications
+- Document error responses
+
+## Best Practices
+- Regular review of monitoring setup
+- Update monitoring as needed
+- Document monitoring tools
+- Train team on monitoring
+- Regular cleanup of old alerts
+
+## AI Software Architect Integration
+- Request monitoring reviews: "Review this monitoring strategy for [component]"
+- Leverage platform_engineer specialist from @.architecture/members.yml
+- Consider monitoring tech debt from @.architecture/docs/tech_debt.md
+- Use performance_specialist for performance monitoring design

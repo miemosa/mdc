@@ -1,0 +1,31 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Authentication and Security Rules
+
+## Authentication Flow
+- Authentication tokens must be passed to AIPS server and validated
+- Implement request referral checking for page/VPN validation
+- Use cross-site request forgery (CSRF) tokens
+- Plan for API-based token translation (collaboration with security team)
+
+## Security Measures
+- Implement proper PII redaction for sensitive data
+- Use encryption for chat logs and emails
+- Follow security team's vendor management process
+- Limit access to logs to authorized personnel only
+- Implement proper data retention policies
+
+## Access Control
+- External controllers must handle requests from outside AIPS
+- Internal controllers must handle AIPS-specific functionality
+- Implement proper rate limiting for external requests
+- Validate all incoming requests for proper authentication
+
+## Data Protection
+- Encrypt sensitive data at rest
+- Implement proper data redaction for PII
+- Follow security team's guidelines for data handling
+- Use secure storage solutions for logs and sensitive information

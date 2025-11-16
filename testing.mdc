@@ -1,0 +1,60 @@
+---
+alwaysApply: false
+---
+
+# Testing Rules
+
+## Running Tests
+
+- When running unit tests, always run using command "uv run pytest ..."
+- Always prefix python scripts using "uv run"
+
+## Coverage Requirements
+
+- New Python files must have test coverage
+- Maintain minimum coverage requirements
+- Include both unit and integration tests
+- Test all critical paths
+- Document test requirements in PRs
+
+## Test Organization
+
+- Organize tests in subfolders by feature/component
+- Follow code organization guidelines from @.architecture/docs/architecture.md
+- Keep test files close to implementation
+- Use clear test naming conventions
+- Document test setup requirements
+- Reference domain-specific testing patterns:
+  - GUS testing: @.architecture/docs/GUS_STATE_MANAGEMENT_GUIDE.md (testing section)
+  - Complex flows: @.architecture/docs/UPSELL_AGENT_FLOW.md (testing considerations)
+
+## Test Quality
+
+- Avoid flaky tests
+- Keep tests focused and atomic
+- Use proper test fixtures
+- Clean up test data
+- Mock external dependencies
+
+## Test Tools
+
+- Use pytest for Python tests
+- Use Jest for JavaScript tests
+- Implement proper test runners
+- Use appropriate assertion libraries
+- Configure test coverage reporting
+
+## Best Practices
+
+- Write tests before fixing bugs
+- Include tests in all PRs
+- Review test coverage in PRs
+- Document test scenarios
+- Regular test maintenance
+
+## AI Software Architect Integration
+
+- Request test architecture reviews: "Review this testing strategy for [component]"
+- Leverage test_architect specialist from @.architecture/members.yml
+- Consider technical debt impact from @.architecture/docs/tech_debt.md when planning tests
+- Use intelligent specialist selection for testing concerns

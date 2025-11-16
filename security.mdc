@@ -1,0 +1,47 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Security Rules
+
+## Authentication & Authorization
+- Use secure authentication methods
+- Implement proper session management
+- Use role-based access control
+- Secure all API endpoints
+- Implement proper password policies
+
+## Data Protection
+- Encrypt sensitive data
+- Use secure communication (HTTPS)
+- Implement proper input validation
+- Follow data minimization principles
+- Use secure storage methods
+
+## Code Security
+- Keep dependencies updated
+- Scan for vulnerabilities
+- Follow secure coding practices
+- Review code for security issues
+- Use security headers
+
+## Infrastructure
+- Use secure configuration
+- Implement proper logging
+- Monitor security events
+- Use secure deployment practices
+- Regular security audits
+
+## Compliance
+- Follow security standards
+- Document security measures
+- Regular security training
+- Incident response plan
+- Regular security reviews
+
+## AI Software Architect Integration
+- Request security reviews: "Review this implementation for security vulnerabilities"
+- Leverage security_architect specialist from @.architecture/members.yml
+- Follow security principles from @.architecture/decisions/principles.md
+- Use intelligent specialist selection for security concerns

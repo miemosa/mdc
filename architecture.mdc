@@ -1,0 +1,42 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Architecture and Code Organization Rules
+
+## Directory Structure
+- Follow the established directory structure in @.architecture/docs/architecture.md
+- Keep controllers thin and focused on request handling
+- Place business logic in service classes
+- Use models for data access and validation
+- Keep routes organized by feature/domain
+
+## Code Style
+- Follow PEP 8 for Python code
+- Use TypeScript for frontend code
+- Document all public APIs and classes
+- Keep functions small and focused
+- Use meaningful variable and function names
+
+## Architecture Decisions
+- Document all significant architectural decisions in @.architecture/decisions/
+- Follow the ADR template format from @.architecture/decisions/adr_template.md
+- Update architecture documentation when making significant changes
+- Review architecture decisions periodically
+
+## AI Software Architect Integration
+- Leverage specialist perspectives from @.architecture/members.yml for reviews
+- Use intelligent specialist selection by describing the context clearly
+- Reference detailed architecture guides for domain-specific work:
+  - GUS state management: @.architecture/docs/GUS_STATE_MANAGEMENT_GUIDE.md
+  - Upsell system flows: @.architecture/docs/UPSELL_AGENT_FLOW.md
+  - Technical debt priorities: @.architecture/docs/tech_debt.md
+- Request architecture reviews with context: "Review this [component] implementation"
+
+## Dependencies
+- Keep dependencies up to date
+- Document all external dependencies
+- Use virtual environments for Python
+- Use package.json for Node.js dependencies
+- Lock dependency versions

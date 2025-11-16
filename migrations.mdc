@@ -1,0 +1,43 @@
+---
+description: Instructions for creating and applying new database migrations
+alwaysApply: false
+---
+
+# Database Migration Rules
+
+## Migration Creation
+
+- Create empty migration: `uv run flask db revision -m "your migration message"`
+- Create migration from model changes: `uv run flask db migrate -m "your migration message"`
+- Follow Alembic documentation for writing migration scripts
+- Use timestamp-based naming format: `YYYYMMDD_HHMMSS_<revision_id>_<slug>.py`
+
+## Migration Application
+
+- Apply migrations locally: `uv run flask db upgrade`
+- View migration history: `uv run flask db history`
+- Resolve split-head migrations: `uv run flask db merge heads -m "Merge migration heads"`
+
+## Deployment Process
+
+1. Merge branch to main
+2. Wait for Switchboard autobuild to staging
+3. Run migration in Staging via admin dashboard
+4. Verify staging functionality
+5. Verify Switchboard deploy
+6. Run migrations in prod and demo dashboards
+7. Verify all environments
+
+## Vector Database
+
+- Use PGVector in SQLAlchemy for vector operations
+- Follow PGVector documentation for vector operations
+- Ensure proper indexing for vector columns
+
+## Best Practices
+
+- Always test migrations locally first
+- Include both upgrade and downgrade paths
+- Document complex migration logic
+- Review migrations before deployment
+- Keep migrations atomic and focused

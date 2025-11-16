@@ -1,0 +1,45 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Environment Rules
+
+## Environment Types
+- development: Local development environment
+- staging: Pre-production testing environment
+- demo: Demo environment for external access
+- production: Production environment
+
+## Access Control
+- Controllers and Application views are available in all environments for internal traffic
+- External controllers are rate-limited to 10 reqs/sec
+- External API access is only available at specific URLs:
+  - Demo: https://ai-platform-services.gusto-demo.com/external/api
+  - Production: https://ai-platform-services.gusto.com/external/api
+
+## Secrets Management
+- Use AWS Secrets Manager for sensitive data
+- Access secrets via environment library:
+  ```python
+  from ai_platform_services.libraries.environment import Secrets
+  print(Secrets.OPTIMIZELY.value)
+  ```
+- Add new secrets in:
+  1. environment/__init__.py
+  2. helm/ai-platform-services/values.yml
+  3. AWS Secrets Manager
+
+## Feature Flags
+- Use Optimizely for feature flags and experiments
+- Access feature flags via:
+  ```python
+  from ai_platform_services.libraries.optimizely import OptimizelySingleton
+  OptimizelySingleton.is_feature_flag_enabled('ff_name', 'enrollment_id')
+  ```
+
+## Deployment
+- Follow the deployment process in migrations/README.md
+- Verify changes in staging before production
+- Run migrations in order: staging -> demo -> production
+- Use the migrations admin dashboard for each environment

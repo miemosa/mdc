@@ -1,0 +1,136 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Feature Implementation Rules
+
+## Overview
+This rule set provides guidelines for implementing new features in the AI Platform Services, ensuring consistency with our architecture and quality standards.
+
+## Design Phase Rules
+
+1. **Architecture Alignment**
+   - All features must align with the layered architecture defined in @.architecture/docs/architecture.md
+   - Features must be placed in the appropriate system layer (Foundation, Runtime, Verification, or Extension)
+   - Clear boundaries must be defined between components
+   - Integration points with existing services must be documented
+   - Request architecture review: "Review this [feature] implementation for best practices"
+
+2. **Interface Definition**
+   - All public interfaces must be documented before implementation
+   - API contracts must be clearly specified
+   - Data models must be defined and documented
+   - Thread safety requirements must be explicitly stated
+   - Redis state management must be planned if needed
+
+3. **Dependency Management**
+   - Minimize dependencies between components
+   - Document all required services
+   - Plan for testing and mocking
+   - Use singleton pattern where appropriate
+   - Document Datadog integration points
+
+4. **Extension Points**
+   - Identify and document extension interfaces
+   - Plan for future enhancements
+   - Document tool registration patterns
+   - Specify agent configuration requirements
+
+## Implementation Phase Rules
+
+1. **Code Structure**
+   - Follow singleton pattern for global services
+   - Implement thread-safe operations
+   - Include Datadog logging
+   - Add verification points
+   - Implement Redis state management if needed
+
+2. **Communication Patterns**
+   - Use event-driven communication
+   - Implement clear state transitions
+   - Ensure thread safety
+   - Support serialization
+   - Implement proper error handling
+
+3. **Service Integration**
+   - Define clear service boundaries
+   - Implement retry and error handling
+   - Support asynchronous operation
+   - Include Datadog metrics
+   - Add proper logging
+
+## Verification Phase Rules
+
+1. **Testing Requirements**
+   - Write unit tests for all components
+   - Include integration tests for component interaction
+   - Add system tests for end-to-end workflows
+   - Implement performance tests for critical paths
+   - Add Redis state verification tests
+
+2. **Manual Verification**
+   - Document human intervention points
+   - Verify error handling and recovery
+   - Assess performance characteristics
+   - Confirm extensibility
+   - Test thread safety
+
+## Documentation Requirements
+
+1. **Code Documentation**
+   - Document all public interfaces
+   - Include usage examples
+   - Document extension points
+   - Keep documentation up to date
+   - Document Redis state structure
+
+2. **Monitoring Documentation**
+   - Document Datadog logging
+   - Specify performance metrics
+   - Define alert conditions
+   - Document monitoring requirements
+   - Document error tracking
+
+## Implementation Checklist
+
+For each new feature:
+
+- [ ] Design aligns with layered architecture
+- [ ] Clear separation of concerns
+- [ ] Well-defined interfaces
+- [ ] Thread-safe implementation
+- [ ] Redis state management (if needed)
+- [ ] Datadog integration
+- [ ] Tool registration (if applicable)
+- [ ] Agent configuration (if applicable)
+- [ ] Testing strategy established
+- [ ] Documentation prepared
+
+## AI Software Architect Integration
+
+When implementing features, leverage the AI Software Architect framework:
+
+1. **Pre-Implementation Review**
+   - Request specialist review: "Review this [feature] design before implementation"
+   - Reference domain-specific guides:
+     - For GUS features: @.architecture/docs/GUS_STATE_MANAGEMENT_GUIDE.md
+     - For upsell features: @.architecture/docs/UPSELL_AGENT_FLOW.md
+     - For tech debt considerations: @.architecture/docs/tech_debt.md
+
+2. **Implementation Guidance**
+   - Get specialist perspectives on complex decisions
+   - Use intelligent specialist selection based on feature domain
+   - Follow architecture principles from @.architecture/decisions/principles.md
+
+3. **Post-Implementation Review**
+   - Request architecture review of completed implementation
+   - Validate against specialist expertise areas from @.architecture/members.yml
+
+## References
+
+- @.architecture/implementation/feature_guide.md - Feature Implementation Guide
+- @.architecture/docs/architecture.md - Architecture Documentation  
+- @development.mdc - Development Guidelines
+- @testing.mdc - Testing Guidelines
+- @monitoring.mdc - Monitoring Guidelines

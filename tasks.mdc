@@ -1,0 +1,34 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Task Processing Rules
+
+## Job Processing Guidelines
+- Use Celery for long-running tasks (>0.5 seconds)
+- Keep short-running tasks (<0.5 seconds) in Flask app
+- Use Celery for AI evaluation jobs
+- Implement proper error handling and retries
+- Monitor job performance and completion
+
+## Task Organization
+- Separate evaluation jobs into dedicated service
+- Use cron jobs for scheduled tasks
+- Implement on-demand task processing
+- Keep task logic modular and maintainable
+- Document task dependencies and requirements
+
+## Performance Optimization
+- Monitor task execution times
+- Implement proper task queuing
+- Use appropriate worker configurations
+- Monitor Celery worker performance
+- Implement proper task prioritization
+
+## Best Practices
+- Keep tasks focused and atomic
+- Implement proper logging and monitoring
+- Use appropriate task timeouts
+- Handle task failures gracefully
+- Regular review of task performance

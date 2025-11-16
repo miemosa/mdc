@@ -1,0 +1,41 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Frontend Development Rules
+
+## Development Environment
+- Use Node.js version specified in `.nvmrc`
+- Use yarn for package management
+- Use webpack for build configuration
+- Use TypeScript for type safety
+- Use ESLint for code quality
+
+## Code Organization
+- Keep components small and focused
+- Use functional components with hooks
+- Follow the established directory structure
+- Keep styles modular and maintainable
+- Use proper TypeScript types
+
+## Testing
+- Write unit tests for all components
+- Use Jest for testing
+- Maintain test coverage above 80%
+- Test user interactions
+- Mock external dependencies
+
+## Build and Deployment
+- Use webpack for building
+- Optimize bundle size
+- Use proper source maps
+- Follow security best practices
+- Keep dependencies updated
+
+## Performance
+- Optimize component rendering
+- Use proper caching strategies
+- Minimize bundle size
+- Use code splitting
+- Monitor performance metrics
